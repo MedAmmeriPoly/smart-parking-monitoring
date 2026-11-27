@@ -170,7 +170,7 @@ st.sidebar.markdown(
     unsafe_allow_html=True,
 )
 st.sidebar.markdown("---")
-st.sidebar.caption("Développé par [Nom & Prénom], 5ème année Génie Informatique")
+st.sidebar.caption("Développé par Mohamed Ammeri, 5ème année Génie Informatique")
 
 # ---------------------------------------------------------------------------
 # 4. En-tête
